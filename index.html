@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sahulat - Home Services</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+
+            <a href="#" class="logo">
+                <i class="fas fa-house"></i>
+                Sahulat
+            </a>
+            <button class="menu-toggle" aria-label="Open navigation">
+    <i class="fas fa-bars"></i>
+     </button>
+
+
+      <nav>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="providers.html">Providers</a>
+    <a href="provider-profile.html">Provider Profile</a>
+    <a href="booking.html">Booking</a>
+    <a href="my-bookings.html">My Bookings</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+            <a href="#services" class="nav-btn">
+                Find a Service
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <span class="tag">YOUR EVERYDAY HELPER</span>
+
+                <h1>
+                    Everyday Services,
+                    <span>Made Simple.</span>
+                </h1>
+
+                <p>
+                    Find trusted professionals for your home.
+                    Book services easily and enjoy more time
+                    for what matters.
+                </p>
+
+                <form class="search-box" action="#services">
+
+                    <input
+                        type="search"
+                        placeholder="What service do you need?"
+                        aria-label="Search for a service"
+                    >
+
+                    <button type="submit">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        Search
+                    </button>
+
+                </form>
+
+                <div class="hero-info">
+
+                    <span>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Easy Booking
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-shield-halved"></i>
+                        Trusted Providers
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-image">
+
+                <img src="images/women.png" alt="Not Found">
+            </div>
+        </div>
+    
+    </section>
+
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="tag">OUR SERVICES</span>
+
+                <h2>What Do You Need Today?</h2>
+
+                <p>
+                    Explore our everyday services in one place.
+                </p>
+
+            </div>
+
+
+            <div class="service-grid">
+
+                <!-- Home Services -->
+                <a href="#providers" class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-house"></i>
+                    </div>
+
+                    <h3>Home Services</h3>
+
+                    <p>
+                        Cleaning, plumbing, electrical and more.
+                    </p>
+
+                    <span class="explore">
+                        Explore Services
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <!-- Health -->
+                <a href="#providers" class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+
+                    <h3>Health</h3>
+
+                    <p>
+                        Find convenient healthcare services.
+                    </p>
+
+                    <span class="explore">
+                        Explore Services
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <!-- Bills and Top-ups -->
+                <a href="#providers" class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+
+                    <h3>Bills & Top-ups</h3>
+
+                    <p>
+                        Manage your everyday bill needs.
+                    </p>
+
+                    <span class="explore">
+                        Explore Services
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+
+                <!-- Education -->
+                <a href="#providers" class="service-card">
+
+                    <div class="service-icon">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+
+                    <h3>Education</h3>
+
+                    <p>
+                        Discover tutoring and learning support.
+                    </p>
+
+                    <span class="explore">
+                        Explore Services
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- Provider Listing Section -->
+<section class="providers section" id="providers">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="tag">OUR PROFESSIONALS</span>
+            <h2>Find Trusted Service Providers</h2>
+            <p>Choose the right professional for your everyday needs.</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="provider-filters">
+
+            <div class="filter-group">
+                <label for="category">Service Category</label>
+                <select id="category">
+                    <option>All Services</option>
+                    <option>Plumbing</option>
+                    <option>Electrical</option>
+                    <option>Cleaning</option>
+                    <option>Painting</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="area">Select Area</label>
+                <select id="area">
+                    <option>All Areas</option>
+                    <option>Gulshan</option>
+                    <option>PECHS</option>
+                    <option>Johar</option>
+                    <option>North Nazimabad</option>
+                </select>
+            </div>
+
+            <button class="filter-btn" type="button">
+                <i class="fa-solid fa-filter"></i>
+                Filter
+            </button>
+
+        </div>
+
+        <!-- Provider Cards -->
+        <div class="provider-grid">
+
+            <!-- Provider 1 -->
+            <div class="provider-card">
+
+                <div class="provider-top">
+                    <div class="provider-icon">
+                        <i class="fa-solid fa-wrench"></i>
+                    </div>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified
+                    </span>
+                </div>
+
+                <h3>Muhammad Ali</h3>
+                <p class="provider-service">Plumbing Specialist</p>
+
+                <div class="provider-rating">
+                    <i class="fa-solid fa-star"></i>
+                    <strong>4.8</strong>
+                    <span>(120 reviews)</span>
+                </div>
+
+                <p class="provider-area">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Gulshan, PECHS
+                </p>
+        <a href="#provider-profile" class="provider-btn">
+                    View Profile
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              
+
+            </div>
+
+
+            <!-- Provider 2 -->
+            <div class="provider-card">
+
+                <div class="provider-top">
+                    <div class="provider-icon">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified
+                    </span>
+                </div>
+
+                <h3>Ahmed Khan</h3>
+                <p class="provider-service">Electrician</p>
+
+                <div class="provider-rating">
+                    <i class="fa-solid fa-star"></i>
+                    <strong>4.9</strong>
+                    <span>(95 reviews)</span>
+                </div>
+
+                <p class="provider-area">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Johar, Gulshan
+                </p>
+
+                <a href="#provider-profile" class="provider-btn">
+                    View Profile
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <!-- Provider 3 -->
+            <div class="provider-card">
+
+                <div class="provider-top">
+                    <div class="provider-icon">
+                        <i class="fa-solid fa-broom"></i>
+                    </div>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified
+                    </span>
+                </div>
+
+                <h3>Fatima Services</h3>
+                <p class="provider-service">Home Cleaning</p>
+
+                <div class="provider-rating">
+                    <i class="fa-solid fa-star"></i>
+                    <strong>4.7</strong>
+                    <span>(80 reviews)</span>
+                </div>
+
+                <p class="provider-area">
+                    <i class="fa-solid fa-location-dot"></i>
+                    PECHS, Johar
+                </p>
+
+                <a href="#provider-profile" class="provider-btn">
+                    View Profile
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <!-- Provider 4 -->
+            <div class="provider-card">
+
+                <div class="provider-top">
+                    <div class="provider-icon">
+                        <i class="fa-solid fa-paint-roller"></i>
+                    </div>
+
+                    <span class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified
+                    </span>
+                </div>
+
+                <h3>Usman Raza</h3>
+                <p class="provider-service">Painting Expert</p>
+
+                <div class="provider-rating">
+                    <i class="fa-solid fa-star"></i>
+                    <strong>4.6</strong>
+                    <span>(65 reviews)</span>
+                </div>
+
+                <p class="provider-area">
+                    <i class="fa-solid fa-location-dot"></i>
+                    North Nazimabad, Gulshan
+                </p>
+
+                <a href="#provider-profile" class="provider-btn">
+                    View Profile
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Provider Profile Section -->
+<section class="provider-profile" id="provider-profile">
+
+    <div class="profile-container">
+
+        <div class="profile-heading">
+            <span>PROVIDER DETAILS</span>
+            <h2>Meet Your Service Provider</h2>
+            <p>Find trusted professionals for your home services.</p>
+        </div>
+
+        <div class="profile-card">
+
+            <div class="profile-image">
+                <img src="images/Boy.png" alt="Not Found">
+            </div>
+
+            <div class="profile-info">
+
+                <span class="verified">
+                    <i class="fas fa-check-circle"></i>
+                    Verified Provider
+                </span>
+
+                <h2>Muhammad Ali</h2>
+
+                <p class="profile-service">Plumbing Specialist</p>
+
+                <p><i class="fas fa-star"></i> 4.8 Rating</p>
+
+                <div class="profile-details">
+                    <p><i class="fas fa-briefcase"></i> Experience: 5 Years</p>
+                    <p><i class="fas fa-money-bill-wave"></i> Price Range: PKR 1,500 - 5,000</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Areas Served: Gulshan, PECHS</p>
+                </div>
+
+                <p class="profile-description">
+                    Providing reliable plumbing services with professional care.
+                </p>
+
+                <a href="#booking-form" class="book-now-btn">
+                    Book Now <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Booking Form Section -->
+<section class="booking-section section" id="booking-form">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="tag">BOOK A SERVICE</span>
+            <h2>Schedule Your Booking</h2>
+            <p>Fill in your details to request a service.</p>
+        </div>
+
+        <div class="booking-card">
+
+            <form action="#booking-form" method="get">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="customer-name">Full Name *</label>
+
+                        <input
+                            type="text"
+                            id="customer-name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required
+                            minlength="3"
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="03XXXXXXXXX"
+                            pattern="[0-9]{11}"
+                            title="Enter an 11-digit phone number"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="booking-area">Select Area *</label>
+
+                        <select id="booking-area" name="area" required>
+                            <option value="">Choose your area</option>
+                            <option value="Gulshan">Gulshan</option>
+                            <option value="PECHS">PECHS</option>
+                            <option value="Johar">Johar</option>
+                            <option value="North Nazimabad">North Nazimabad</option>
+                        </select>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="booking-date">Booking Date *</label>
+
+                        <input
+                            type="date"
+                            id="booking-date"
+                            name="date"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="time-slot">Select Time Slot *</label>
+
+                    <select id="time-slot" name="time" required>
+                        <option value="">Choose a time slot</option>
+                        <option value="09:00 AM - 11:00 AM">09:00 AM - 11:00 AM</option>
+                        <option value="11:00 AM - 01:00 PM">11:00 AM - 01:00 PM</option>
+                        <option value="02:00 PM - 04:00 PM">02:00 PM - 04:00 PM</option>
+                        <option value="04:00 PM - 06:00 PM">04:00 PM - 06:00 PM</option>
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="notes">Additional Notes *</label>
+
+                    <textarea
+                        id="notes"
+                        name="notes"
+                        rows="5"
+                        placeholder="Describe your service requirements..."
+                        required
+                        minlength="5"
+                    ></textarea>
+                </div>
+
+
+                <button type="submit" class="booking-submit">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Submit Booking
+                </button>
+
+                <p class="form-note">
+                    * All fields are required.
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+
+        <div class="container about-content">
+
+            <div>
+
+                <span class="tag">ABOUT SAHULAT</span>
+
+                <h2>One App for Everyday Needs</h2>
+
+                <p>
+                    Sahulat brings everyday services together in
+                    one convenient place. Discover service providers,
+                    explore available options and make your daily
+                    tasks easier.
+                </p>
+
+                <a href="#services" class="primary-btn">
+                    Explore Services
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="about-box">
+
+                <span>
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </span>
+
+                <h3>Simple. Convenient. Reliable.</h3>
+
+                <p>
+                    Everyday help, all in one place.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!--Contact Section-->
+    <section class="contact-section" id="contact">
+    <h2>Contact Us</h2>
+    <p>We are always here to help you!</p>
+    <a href="mailto:support@sahulat.com">Send Us an Email</a>
+</section>
+    <!-- My Bookings Section -->
+<section class="my-bookings" id="my-bookings">
+
+    <div class="bookings-container">
+
+        <div class="bookings-heading">
+            <span class="section-tag">YOUR ACTIVITY</span>
+            <h2>My Bookings</h2>
+            <p>View your recent service booking details.</p>
+        </div>
+
+        <div class="booking-cards">
+
+            <!-- Booking Card 1 -->
+            <div class="booking-card">
+
+                <div class="booking-card-top">
+                    <div class="booking-icon">
+                        <i class="fas fa-broom"></i>
+                    </div>
+
+                    <span class="status pending">Pending</span>
+                </div>
+
+                <h3>Home Cleaning</h3>
+                <p class="provider-name">Provider: Muhammad Ali</p>
+
+                <div class="booking-details">
+                    <p><i class="fas fa-calendar"></i> 15 December 2026</p>
+                    <p><i class="fas fa-clock"></i> 10:00 AM</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Gulshan-e-Iqbal</p>
+                </div>
+
+                <div class="booking-card-bottom">
+                    <span>Booking ID: #SH101</span>
+                    <strong>PKR 2,000</strong>
+                </div>
+
+            </div>
+
+            <!-- Booking Card 2 -->
+            <div class="booking-card">
+
+                <div class="booking-card-top">
+                    <div class="booking-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+
+                    <span class="status confirmed">Confirmed</span>
+                </div>
+
+                <h3>Plumbing Service</h3>
+                <p class="provider-name">Provider: Ahmed Khan</p>
+
+                <div class="booking-details">
+                    <p><i class="fas fa-calendar"></i> 17 December 2026</p>
+                    <p><i class="fas fa-clock"></i> 02:00 PM</p>
+                    <p><i class="fas fa-map-marker-alt"></i> PECHS</p>
+                </div>
+
+                <div class="booking-card-bottom">
+                    <span>Booking ID: #SH102</span>
+                    <strong>PKR 1,500</strong>
+                </div>
+
+            </div>
+
+            <!-- Booking Card 3 -->
+            <div class="booking-card">
+
+                <div class="booking-card-top">
+                    <div class="booking-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+
+                    <span class="status completed">Completed</span>
+                </div>
+
+                <h3>Electrical Repair</h3>
+                <p class="provider-name">Provider: Usman Malik</p>
+
+                <div class="booking-details">
+                    <p><i class="fas fa-calendar"></i> 10 December 2026</p>
+                    <p><i class="fas fa-clock"></i> 11:00 AM</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Bahadurabad</p>
+                </div>
+
+                <div class="booking-card-bottom">
+                    <span>Booking ID: #SH103</span>
+                    <strong>PKR 1,800</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- Footer Section -->
+<footer class="footer" id="contact">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2><i class="fas fa-leaf"></i> Sahulat</h2>
+            <p>
+                Making everyday services easier and more accessible.
+                Find trusted professionals for your daily needs.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#providers">Providers</a></li>
+                <li><a href="#my-bookings">My Bookings</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-services">
+            <h3>Our Services</h3>
+            <ul>
+                <li>Home Services</li>
+                <li>Health</li>
+                <li>Bills & Top-ups</li>
+                <li>Education</li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-envelope"></i> support@sahulat.pk</p>
+            <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+            <p><i class="fas fa-map-marker-alt"></i> Pakistan</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Sahulat. All Rights Reserved.</p>
+        <p>Made with care for a better everyday experience.</p>
+    </div>
+
+</footer>
+</body>
+</html>
